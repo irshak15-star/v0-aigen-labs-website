@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore our portfolio of successful case studies and see how we've helped businesses transform and grow.">
+    <title>Cases | Aigen Labs</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container navbar-container">
+                <div class="logo">
+                    <h1>Aigen Labs</h1>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="cases.html" class="active">Cases</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/1234567890?text=Hello%20Aigen%20Labs%2C%20I%20want%20to%20discuss%20my%20project" target="_blank" class="whatsapp-btn" title="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004c-1.325 0-2.605.253-3.859.747 1.769-1.899 4.414-2.557 6.662-1.705 2.248.852 3.524 3.06 3.524 5.556 0 3.859-3.153 7.012-7.012 7.012-1.326 0-2.605-.253-3.859-.747 1.769 1.899 4.414 2.557 6.662 1.705 2.248-.852 3.524-3.06 3.524-5.556 0-3.859-3.153-7.012-7.012-7.012"/>
+        </svg>
+    </a>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Cases</h1>
+            <p>Proven results across diverse industries and business models</p>
+        </div>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="cases-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Cases</button>
+                <button class="filter-btn" data-filter="marketing">Digital Marketing</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="development">Web Development</button>
+                <button class="filter-btn" data-filter="automation">Automation</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Grid -->
+    <section class="cases-grid-section">
+        <div class="container">
+            <div class="cases-grid">
+                <!-- Case 1 -->
+                <div class="case-card" data-category="marketing">
+                    <div class="case-image">
+                        <img src="images/placeholder.jpg" alt="E-Commerce Growth Campaign">
+                        <div class="case-overlay">
+                            <button class="case-view-btn" onclick="openCaseModal(0)">View Case</button>
+                        </div>
+                    </div>
+                    <div class="case-info">
+                        <span class="case-badge">Digital Marketing</span>
+                        <h3>E-Commerce Growth Campaign</h3>
+                        <p>300% increase in online sales</p>
+                    </div>
+                </div>
+
+                <!-- Case 2 -->
+                <div class="case-card" data-category="branding">
+                    <div class="case-image">
+                        <img src="images/placeholder.jpg" alt="Brand Relaunch Strategy">
+                        <div class="case-overlay">
+                            <button class="case-view-btn" onclick="openCaseModal(1)">View Case</button>
+                        </div>
+                    </div>
+                    <div class="case-info">
+                        <span class="case-badge">Branding</span>
+                        <h3>Brand Relaunch Strategy</h3>
+                        <p>Complete brand transformation</p>
+                    </div>
+                </div>
+
+                <!-- Case 3 -->
+                <div class="case-card" data-category="development">
+                    <div class="case-image">
+                        <img src="images/placeholder.jpg" alt="Website Redesign & Development">
+                        <div class="case-overlay">
+                            <button class="case-view-btn" onclick="openCaseModal(2)">View Case</button>
+                        </div>
+                    </div>
+                    <div class="case-info">
+                        <span class="case-badge">Web Development</span>
+                        <h3>Website Redesign & Development</h3>
+                        <p>Modern, fast, conversion-focused site</p>
+                    </div>
+                </div>
+
+                <!-- Case 4 -->
+                <div class="case-card" data-category="automation">
+                    <div class="case-image">
+                        <img src="images/placeholder.jpg" alt="Workflow Automation Suite">
+                        <div class="case-overlay">
+                            <button class="case-view-btn" onclick="openCaseModal(3)">View Case</button>
+                        </div>
+                    </div>
+                    <div class="case-info">
+                        <span class="case-badge">Automation</span>
+                        <h3>Workflow Automation Suite</h3>
+                        <p>Reduced operational costs by 40%</p>
+                    </div>
+                </div>
+
+                <!-- Case 5 -->
+                <div class="case-card" data-category="marketing">
+                    <div class="case-image">
+                        <img src="images/placeholder.jpg" alt="Social Media Strategy">
+                        <div class="case-overlay">
+                            <button class="case-view-btn" onclick="openCaseModal(4)">View Case</button>
+                        </div>
+                    </div>
+                    <div class="case-info">
+                        <span class="case-badge">Digital Marketing</span>
+                        <h3>Social Media Strategy</h3>
+                        <p>2.5x engagement growth</p>
+                    </div>
+                </div>
+
+                <!-- Case 6 -->
+                <div class="case-card" data-category="development">
+                    <div class="case-image">
+                        <img src="images/placeholder.jpg" alt="Mobile App Development">
+                        <div class="case-overlay">
+                            <button class="case-view-btn" onclick="openCaseModal(5)">View Case</button>
+                        </div>
+                    </div>
+                    <div class="case-info">
+                        <span class="case-badge">Web Development</span>
+                        <h3>Mobile App Development</h3>
+                        <p>50K+ users in first month</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Modal -->
+    <div id="caseModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <h2 id="modalTitle">Case Title</h2>
+                <div class="modal-details">
+                    <div class="modal-section">
+                        <h3>Challenge</h3>
+                        <p id="modalChallenge">Challenge description</p>
+                    </div>
+                    <div class="modal-section">
+                        <h3>Solution</h3>
+                        <p id="modalSolution">Solution description</p>
+                    </div>
+                    <div class="modal-section">
+                        <h3>Results</h3>
+                        <div id="modalResults"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>See Your Project Come to Life</h2>
+            <p>Ready to achieve similar results for your business?</p>
+            <a href="contact.html" class="btn btn-primary btn-large">Request a Proposal</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Aigen Labs</h3>
+                    <p>Transform your business into a brand with our comprehensive digital solutions.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Facebook</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Digital Marketing</a></li>
+                        <li><a href="services.html">Brand Identity Design</a></li>
+                        <li><a href="services.html">Web Development</a></li>
+                        <li><a href="services.html">Business Automation</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="cases.html">Our Cases</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#" class="privacy-link">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📧 <a href="mailto:hello@aigenlabs.com">hello@aigenlabs.com</a></p>
+                    <p>📱 <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                    <p>📍 San Francisco, CA</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Aigen Labs. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

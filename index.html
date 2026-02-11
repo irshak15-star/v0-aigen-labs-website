@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Transform your business into a brand with Aigen Labs. Expert marketing, branding, web development, and automation solutions.">
+    <title>Aigen Labs | Marketing Agency & Digital Solutions</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container navbar-container">
+                <div class="logo">
+                    <h1>Aigen Labs</h1>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="cases.html">Cases</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/1234567890?text=Hello%20Aigen%20Labs%2C%20I%20want%20to%20discuss%20my%20project" target="_blank" class="whatsapp-btn" title="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004c-1.325 0-2.605.253-3.859.747 1.769-1.899 4.414-2.557 6.662-1.705 2.248.852 3.524 3.06 3.524 5.556 0 3.859-3.153 7.012-7.012 7.012-1.326 0-2.605-.253-3.859-.747 1.769 1.899 4.414 2.557 6.662 1.705 2.248-.852 3.524-3.06 3.524-5.556 0-3.859-3.153-7.012-7.012-7.012"/>
+        </svg>
+    </a>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>We turn businesses into <span class="highlight">brands</span></h1>
+                <p>Strategic marketing, branding, development, and automation solutions designed to accelerate your business growth and establish market authority.</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">Explore Services</a>
+                    <a href="contact.html" class="btn btn-secondary">Request Proposal</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/placeholder.jpg" alt="Hero Image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Comprehensive solutions tailored to your business needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <div class="service-badge">Marketing</div>
+                    <h3>Digital Marketing</h3>
+                    <p>Strategic campaigns that reach and convert your target audience</p>
+                    <button class="service-toggle" data-service="digital-marketing">See Details</button>
+                    <div class="service-details" id="digital-marketing">
+                        <p>Comprehensive digital marketing strategies including SEO, PPC, social media management, and content marketing to drive traffic and conversions.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <div class="service-badge">Branding</div>
+                    <h3>Brand Identity Design</h3>
+                    <p>Create memorable visual identities that resonate with your audience</p>
+                    <button class="service-toggle" data-service="branding">See Details</button>
+                    <div class="service-details" id="branding">
+                        <p>Full branding solutions from logo design to brand guidelines, ensuring consistency across all touchpoints.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <div class="service-badge">Development</div>
+                    <h3>Web Development</h3>
+                    <p>Fast, responsive websites built with modern technologies</p>
+                    <button class="service-toggle" data-service="web-dev">See Details</button>
+                    <div class="service-details" id="web-dev">
+                        <p>Custom web development using modern frameworks to build performant, scalable applications for your business.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <div class="service-badge">Technology</div>
+                    <h3>Business Automation</h3>
+                    <p>Streamline operations with intelligent automation solutions</p>
+                    <button class="service-toggle" data-service="automation">See Details</button>
+                    <div class="service-details" id="automation">
+                        <p>Automate repetitive tasks and workflows to improve efficiency and reduce operational costs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="why-choose">
+        <div class="container">
+            <h2>Why Choose Aigen Labs?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Award-Winning</h3>
+                    <p>Recognized for excellence and innovation in digital solutions</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">👥</div>
+                    <h3>Expert Team</h3>
+                    <p>Industry veterans with proven track record of success</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Efficient processes that deliver results without compromising quality</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">✓</div>
+                    <h3>100% Dedicated</h3>
+                    <p>Your success is our priority with full commitment to growth</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/placeholder.jpg" alt="About Aigen Labs">
+                </div>
+                <div class="about-text">
+                    <h2>About Aigen Labs</h2>
+                    <p>Founded with a vision to revolutionize how businesses approach digital transformation, Aigen Labs brings together creative thinking and technical excellence.</p>
+                    <p>We believe that successful growth requires more than just tools—it requires strategy, innovation, and dedicated partnership. Our mission is to empower businesses of all sizes to compete and thrive in the digital economy.</p>
+                    <p>Our values center on transparency, excellence, and client success. We don't just deliver projects; we build long-term relationships and become an extension of your team.</p>
+                    
+                    <div class="stats-grid">
+                        <div class="stat">
+                            <div class="stat-value">150+</div>
+                            <div class="stat-label">Clients Served</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">500+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">25+</div>
+                            <div class="stat-label">Team Members</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">10+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Our Clients Say</h2>
+            <p class="section-subtitle">Success stories from businesses we've helped grow</p>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"Aigen Labs transformed our brand presence. The results exceeded our expectations within the first month."</p>
+                    <div class="testimonial-author">
+                        <strong>Sarah Johnson</strong>
+                        <span>CEO, TechStartup Inc</span>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"Their strategic approach and execution are unmatched. Highly recommend for any scale of business."</p>
+                    <div class="testimonial-author">
+                        <strong>Michael Chen</strong>
+                        <span>Marketing Director, Global Corp</span>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"Professional, responsive, and results-driven. Aigen Labs is our trusted partner for all digital needs."</p>
+                    <div class="testimonial-author">
+                        <strong>Emma Davis</strong>
+                        <span>Founder, Creative Agency</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Aigen Labs</h3>
+                    <p>Transform your business into a brand with our comprehensive digital solutions.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Facebook</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Digital Marketing</a></li>
+                        <li><a href="services.html">Brand Identity Design</a></li>
+                        <li><a href="services.html">Web Development</a></li>
+                        <li><a href="services.html">Business Automation</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="cases.html">Our Cases</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#" class="privacy-link">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📧 <a href="mailto:hello@aigenlabs.com">hello@aigenlabs.com</a></p>
+                    <p>📱 <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                    <p>📍 San Francisco, CA</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Aigen Labs. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
